@@ -2,3 +2,7 @@ Here are the dependencies to be installed:
 -requests
 -python-docx
 -deep_translator
+
+
+>> To install, run:
+  pip install "dependency"
