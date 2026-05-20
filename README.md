@@ -21,7 +21,7 @@ A Python-based cybersecurity automation tool that retrieves vulnerability data f
 ## Example Output
 <img width="447" height="41" alt="image" src="https://github.com/user-attachments/assets/f2500079-1b97-4c4f-ad73-3e75cc605c54" />
 <img width="240" height="39" alt="image" src="https://github.com/user-attachments/assets/9a720ef2-a2b6-4870-9ddd-e0d3877cc495" />
-<img width="1670" height="833" alt="image" src="https://github.com/user-attachments/assets/e20bbda1-920f-4f91-b655-5b0da9fce750" />
+<img width="1567" height="785" alt="Image" src="https://github.com/user-attachments/assets/b2a40617-cd43-41fb-9712-6311a78c1804" />
 
 ## Installation
 
