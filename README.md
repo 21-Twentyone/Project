@@ -38,17 +38,16 @@ python main.py
 ```
 
 ## Project Structure
-
 ```bash
-.
-├── main.py
-├── report_generator.py
-├── api_handler.py
-├── output/
+NVD-Vulnerability-Report-Generator/
+│
+├── automation.py
+├── README.md
 ├── requirements.txt
-└── README.md
+├── LICENSE
+│
+└── generated_reports/
 ```
-
 ## Future Improvements
 -Incorporating a professional template
 -Extraction of both the CVSS v4 score and CVSS v3 score
