@@ -1,4 +1,4 @@
 Here are the dependencies to be installed:
 -requests
 -python-docx
--deepl-translator
+-deep_translator
