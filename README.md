@@ -26,7 +26,7 @@ A Python-based cybersecurity automation tool that retrieves vulnerability data f
 ## Installation
 
 ```bash
-git clone https://github.com/21-Twentyone/NVD-Docx-Generator.git
+git clone https://github.com/21-Twentyone/NVD-Vulnerability-Report-Generator.git
 cd NVD-Docx-Generator
 pip install -r requirements.txt
 ```
