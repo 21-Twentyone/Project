@@ -50,13 +50,8 @@ python main.py
 ```
 
 ## Future Improvements
-
-- PDF export support
-- GUI interface
-- Batch CVE processing
-- CVE severity filtering
-- Export templates
-- Logging and error handling improvements
+-Incorporating a professional template
+-Extraction of both the CVSS v4 score and CVSS v3 score
 
 ## Why I Built This
 
