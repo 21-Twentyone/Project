@@ -49,7 +49,7 @@ NVD-Vulnerability-Report-Generator/
 └── generated_reports/
 ```
 ## Future Improvements
--Incorporating a professional template
+-Incorporating a more professional document template.
 
 ## Why I Built This
 
