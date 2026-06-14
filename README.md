@@ -50,7 +50,6 @@ NVD-Vulnerability-Report-Generator/
 ```
 ## Future Improvements
 -Incorporating a professional template
--Extraction of both the CVSS v4 score and CVSS v3 score
 
 ## Why I Built This
 
